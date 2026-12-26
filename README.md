@@ -77,23 +77,29 @@ git clone https://github.com/Oxoxxidane/Code2AE_skill.git code2ae
 
 ## Examples 示例
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/08b31d85-fb81-4233-b920-2188a78017b7">
+        <img src="assets/examples/winter-night.webp" width="100%" alt="A lone figure walking down a snowy road under warm streetlights"><br>
+        <strong>Winter Night</strong>
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/1014fa81-8503-497c-a6ff-ac30b4052bf5">
+        <img src="assets/examples/three-in-the-wind.webp" width="100%" alt="Three lambs running through tall grass at sunset"><br>
+        <strong>Three in the Wind</strong>
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/artifact_v2_job_923bbe846b654be38eb7af427dc111f2">
+        <img src="assets/examples/open-ocean-daylight.webp" width="100%" alt="Sunlight glinting on turquoise waves beneath a cloud-filled sky"><br>
+        <strong>Open Ocean Daylight</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://www.arbifx.com/effects/08b31d85-fb81-4233-b920-2188a78017b7"><img src="assets/examples/winter-night.webp" width="32%" alt="A lone figure on a snowy road beneath golden streetlights · 雪夜 · 独自回家"></a>
-  <a href="https://www.arbifx.com/effects/1014fa81-8503-497c-a6ff-ac30b4052bf5"><img src="assets/examples/three-in-the-wind.webp" width="32%" alt="Three lambs running through tall grass at sunset · 幻想世界 · 三羊逐风"></a>
-  <a href="https://www.arbifx.com/effects/cf8c5dab-d144-49d7-85e6-d2cfce87695b"><img src="assets/examples/window-light.webp" width="32%" alt="Sunlight streaming through an open window onto a desk · 窗边的照片 · 逆光"></a>
+  <a href="https://www.arbifx.com/gallery">Explore more effects · 前往效果广场查看更多效果</a>
 </p>
-
-1. **[Winter Night · 雪夜 · 独自回家](https://www.arbifx.com/effects/08b31d85-fb81-4233-b920-2188a78017b7)**<br>
-   Move the AE camera slowly along a snowy road at night. Fade out each streetlight as the walker passes.<br>
-   让 AE 摄像机在雪夜沿公路缓缓推进。行人每经过一盏路灯，那盏灯就渐渐熄灭。
-
-2. **[Three in the Wind · 幻想世界 · 三羊逐风](https://www.arbifx.com/effects/1014fa81-8503-497c-a6ff-ac30b4052bf5)**<br>
-   In AE, track three lambs at grass level as they bound through a windswept meadow at sunset.<br>
-   在 AE 里让镜头贴近草地，跟拍三只小羊在夕阳下跃过随风起伏的草浪。
-
-3. **[Window Light · 窗边的照片 · 逆光](https://www.arbifx.com/effects/cf8c5dab-d144-49d7-85e6-d2cfce87695b)**<br>
-   In AE, cast sunlight through a window onto a photo on a desk. Show drifting dust only in the sunbeams.<br>
-   在 AE 里让斜阳穿过窗户，落在桌上的照片上。细小的浮尘只在光束里显现。
-
-*Sample prompts inspired by the [ArbiFX gallery](https://www.arbifx.com/gallery). Click a thumbnail to view the original effect.*<br>
-*以上提示词以 [ArbiFX 效果广场](https://www.arbifx.com/gallery) 的作品为灵感。点击缩略图可查看原作。*
