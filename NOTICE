@@ -6,7 +6,7 @@ and references/*.md are licensed under the Apache License, Version 2.0.
 See LICENSE for the full text.
 
 The CLI, renderer and their proprietary embedded resources are closed source.
-See LICENSE-BINARIES.txt for their free-use and redistribution terms. The
+See BINARY-TERMS.txt for their free-use and redistribution terms. The
 separately installed ArbiFX plug-in and Start host retain their own license.
 Third-party components retain their own terms. See THIRD_PARTY_NOTICES.md.
 
@@ -19,7 +19,7 @@ Code2AE 的 SKILL.md、README.md 和 references/*.md 中的原创 Skill 指令
 与文档按 Apache 许可证 2.0 版开源。完整条款见 LICENSE。
 
 CLI、渲染器及其专有内置资源为闭源软件。免费使用和再分发条款见
-LICENSE-BINARIES.txt。另行安装的 ArbiFX 插件与 Start 宿主沿用自身许可。
+BINARY-TERMS.txt。另行安装的 ArbiFX 插件与 Start 宿主沿用自身许可。
 第三方组件遵循各自的许可，详见 THIRD_PARTY_NOTICES.md。
 
 如发行版包含 assets/examples/，其中的缩略图来自 ArbiFX 效果广场，
