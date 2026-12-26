@@ -53,9 +53,9 @@ Describe a scene you want to create in AE, or attach a source project and ask yo
       </a>
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://www.arbifx.com/effects/ba376015-8fcf-4cbe-9b36-fe8924b59bbb">
-        <img src="assets/examples/overhead-lines.webp" width="100%" alt="A worker on a utility pole silhouetted against sunlit clouds"><br>
-        <strong>Overhead Lines</strong>
+      <a href="https://www.arbifx.com/effects/artifact_v2_job_16ba3b5ea3754385b901a034a073f7ab">
+        <img src="assets/examples/optical-confluence.webp" width="100%" alt="Liquid crystal curves with layered reflections and silver highlights"><br>
+        <strong>Optical Confluence</strong>
       </a>
     </td>
   </tr>
