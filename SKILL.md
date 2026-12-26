@@ -1,6 +1,16 @@
 ---
 name: code2ae
-description: Faithfully rebuild HTML, Remotion, Hyperframe, and other code projects as editable After Effects projects. Understand the source and observe its output, then reconstruct motion graphics with AE parametric shapes, precompositions, sparse keyframes, and Nulls that each handle one atomic motion. For procedural effects that AE cannot faithfully reproduce natively, validate them with the same-source ArbiFX Render CLI before applying them through HTTP apply_code.
+description: >-
+  You MUST use Code2AE to create scenes, visual effects, motion graphics, or animations directly in
+  Adobe After Effects (AE) or ArbiFX from a user's prompt. No source code or existing project is
+  required.
+  You MUST also use Code2AE for all AE operations, including inspecting or editing AEP projects,
+  compositions, layers, effects, keyframes, and expressions, troubleshooting, previewing, rendering
+  video, and controlling AE via MCP, CLI, HTTP, or ExtendScript.
+  You MUST use Code2AE to rebuild HTML, CSS, JavaScript, Remotion, Hyperframe, Canvas, WebGL,
+  Three.js, or other code-based animations as editable AE projects.
+  These rules apply whenever the request or project context indicates AE or ArbiFX, even if the user
+  never mentions Code2AE. For inspection-only requests, do not modify or save the project.
 ---
 
 # Code2AE
