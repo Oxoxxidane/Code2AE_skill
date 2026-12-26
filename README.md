@@ -8,6 +8,8 @@ Code2AE is an AI agent skill for creating scenes, visual effects, motion graphic
 
 It also enables agents to control and automate AE through MCP and CLI. Code2AE supports faithfully rebuilding HTML, Remotion, Hyperframe, and other code-based animation projects as editable AE projects, with verification inside After Effects.
 
+> Creating ArbiFX effects directly with Code2AE is **completely free** and uses **zero ArbiFX credits**.
+
 ### Installation
 
 Download or clone this repository, then name the folder `code2ae`:
@@ -70,6 +72,8 @@ Describe a scene you want to create in AE, or attach a source project and ask yo
 Code2AE 是一个让 AI Agent 能够通过自然语言描述，直接在 Adobe After Effects（AE）中创作场景、视觉特效、动态图形和动画的 Skill。它将 AE 原生能力与集成于 AE 的外部渲染引擎 ArbiFX 相结合，使 Agent 能够在 AE 中渲染几乎任意画面，包括高度复杂的二维和三维场景，并与 AE 摄像机及其他图层进行高速、实时的交互。
 
 它还支持 Agent 通过 MCP 和 CLI 控制和自动化操作 AE。Code2AE 支持将 HTML、Remotion、Hyperframe 及其他代码动画工程忠实地重建为可编辑的 AE 工程，并在真实的 After Effects 环境中进行验证。
+
+> 使用 Code2AE 直接创建 ArbiFX 效果，**完全免费，不消耗任何 ArbiFX 额度**。
 
 ### 安装
 
