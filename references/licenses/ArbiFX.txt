@@ -1,0 +1,117 @@
+ArbiFX Proprietary Freeware License
+Version 1.0 — 5 August 2026
+
+Copyright © 2026 ArbiFX. All rights reserved.
+
+1. Scope and Acceptance
+
+This license governs the ArbiFX software distributed with this file, including
+the ArbiFX After Effects plug-in, the ArbiFX Start host, accompanying
+documentation, and updates supplied by ArbiFX (collectively, the “Software”).
+By installing, loading, copying, or using the Software, you accept this
+license. If you do not accept it, do not install, load, copy, or use the
+Software.
+
+“Licensor” means ArbiFX, the copyright holder of the Software. “You” means the
+individual or legal entity using the Software. If you use the Software for an
+organization, you represent that you are authorized to bind that organization.
+
+2. License Grant
+
+Subject to this license, Licensor grants you a worldwide, non-exclusive,
+non-transferable, non-sublicensable, royalty-free license to install and use
+the unmodified Software for any lawful purpose, including commercial creative
+work. You may make one archival copy solely for backup purposes where
+applicable law permits it.
+
+This license does not transfer ownership of the Software. All rights not
+expressly granted are reserved by Licensor.
+
+3. Distribution
+
+You may redistribute only complete, unmodified copies of the Software, and
+only without charge, provided that each copy includes this license, the Chinese
+corresponding Chinese translation, and all third-party notices supplied with
+the Software, including the accompanying third-party font license.
+
+Without Licensor’s prior written permission, you must not sell, resell, rent,
+lease, sublicense, offer paid access to, or otherwise receive consideration
+for the Software, whether by itself or as part of a bundle, service, or other
+offering. You must not remove or alter any copyright, trademark, license, or
+other proprietary notice.
+
+4. Restrictions
+
+Except to the extent that a restriction is unenforceable under applicable law,
+you must not, and must not permit any third party to:
+
+(a) reverse engineer, decompile, disassemble, decode, or otherwise attempt to
+    derive source code, algorithms, data structures, or trade secrets from the
+    Software;
+(b) circumvent or interfere with any technical protection, access control,
+    license-control, integrity, or security mechanism of the Software;
+(c) modify, adapt, translate, create derivative works of, or make a competing
+    product or service from the Software or any portion of it; or
+(d) use the Software in violation of applicable law or the rights of another
+    person or entity.
+
+Nothing in this section limits any non-waivable right that applicable law gives
+to a lawful user, including a right that cannot lawfully be excluded by
+contract.
+
+5. User Content and Output
+
+You retain rights, if any, in content that you create or provide through the
+Software and in output produced from that content. This license does not grant
+you any right in the Software, its source code, embedded assets, trademarks, or
+third-party components merely because they are used to produce that output.
+
+6. Third-Party Components
+
+The Software contains or uses third-party components that are licensed under
+their own terms. Those terms apply to the identified components and prevail in
+the event of a conflict with this license as to those components only.
+
+The bundled font software is licensed under the SIL Open Font License, Version
+1.1. Its complete and controlling license text accompanies the font software
+in unmodified form. This license does not restrict any right granted by that
+font license with respect to the font software.
+
+7. Updates and Support
+
+Licensor may provide, change, suspend, or discontinue updates, features, or
+support at its discretion. An update may be subject to a later version of this
+license if it is supplied with one.
+
+8. Termination
+
+This license terminates automatically if you breach any of its terms. Upon
+termination, you must cease all use of the Software and destroy all copies in
+your possession or control, except to the extent retention is required by
+applicable law. Termination does not affect rights granted by third-party
+licenses for their respective components.
+
+9. Disclaimer of Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+“AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTIES, CONDITIONS, OR REPRESENTATIONS
+OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY. LICENSOR DISCLAIMS ALL
+IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, AVAILABILITY, AND QUIET ENJOYMENT.
+YOU ARE RESPONSIBLE FOR BACKING UP YOUR PROJECTS, CONTENT, AND DATA.
+
+10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR WILL NOT BE LIABLE
+FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL
+DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR BUSINESS
+OPPORTUNITY, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS LICENSE, EVEN
+IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THIS LIMITATION DOES NOT EXCLUDE
+LIABILITY THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.
+
+11. General
+
+If any provision of this license is held unenforceable, it will be enforced to
+the maximum extent permitted and the remaining provisions will remain in
+effect. A failure to enforce a provision is not a waiver. Mandatory consumer
+protection and other mandatory laws remain unaffected.
