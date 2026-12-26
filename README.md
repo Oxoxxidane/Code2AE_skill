@@ -1,6 +1,6 @@
 # Code2AE Skill
 
-[English](#english) · [中文](#中文) · [Examples · 示例](#examples-示例)
+[English](#english) · [Examples · 示例](#examples-示例) · [中文](#中文)
 
 ## English
 
@@ -35,6 +35,35 @@ Before using this skill in your agent, open AE and apply the **ArbiFX/AFX** effe
 Describe a scene you want to create in AE, or attach a source project and ask your agent to rebuild it.
 
 > Use code2ae to rebuild this Remotion project as an editable After Effects project, faithfully reproduce its visuals and motion, and verify the result in AE.
+
+### Examples 示例
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/08b31d85-fb81-4233-b920-2188a78017b7">
+        <img src="assets/examples/winter-night.webp" width="100%" alt="A lone figure walking down a snowy road under warm streetlights"><br>
+        <strong>Winter Night</strong>
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/1014fa81-8503-497c-a6ff-ac30b4052bf5">
+        <img src="assets/examples/three-in-the-wind.webp" width="100%" alt="Three lambs running through tall grass at sunset"><br>
+        <strong>Three in the Wind</strong>
+      </a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.arbifx.com/effects/ba376015-8fcf-4cbe-9b36-fe8924b59bbb">
+        <img src="assets/examples/overhead-lines.webp" width="100%" alt="A worker on a utility pole silhouetted against sunlit clouds"><br>
+        <strong>Overhead Lines</strong>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://www.arbifx.com/gallery">Explore more effects · 前往效果广场查看更多效果</a>
+</p>
 
 ## 中文
 
@@ -74,32 +103,3 @@ git clone https://github.com/Oxoxxidane/Code2AE_skill.git code2ae
 你可以直接描述想在 AE 中创作的场景，也可以附上源工程，请 Agent 将它重建为可编辑的 AE 工程。
 
 > 使用 code2ae，将这个 Remotion 工程重建为可编辑的 AE 工程，忠实还原画面和动画，并完成实际 AE 检查。
-
-## Examples 示例
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.arbifx.com/effects/08b31d85-fb81-4233-b920-2188a78017b7">
-        <img src="assets/examples/winter-night.webp" width="100%" alt="A lone figure walking down a snowy road under warm streetlights"><br>
-        <strong>Winter Night</strong>
-      </a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.arbifx.com/effects/1014fa81-8503-497c-a6ff-ac30b4052bf5">
-        <img src="assets/examples/three-in-the-wind.webp" width="100%" alt="Three lambs running through tall grass at sunset"><br>
-        <strong>Three in the Wind</strong>
-      </a>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.arbifx.com/effects/artifact_v2_job_923bbe846b654be38eb7af427dc111f2">
-        <img src="assets/examples/open-ocean-daylight.webp" width="100%" alt="Sunlight glinting on turquoise waves beneath a cloud-filled sky"><br>
-        <strong>Open Ocean Daylight</strong>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <a href="https://www.arbifx.com/gallery">Explore more effects · 前往效果广场查看更多效果</a>
-</p>
