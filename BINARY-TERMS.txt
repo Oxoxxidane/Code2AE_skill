@@ -1,106 +1,12 @@
-Code2AE Proprietary Freeware License
-Version 1.0
+Code2AE Skill — Apache 2.0 (LICENSE)
+Copyright 2026 Code2AE contributors
 
-1. Covered software
+The CLI (code2ae-http), renderer (arbifx-render) and ArbiFX plug-in
+are closed source and free for personal and commercial use.
+You may redistribute the unmodified CLI and renderer at no charge
+with any version of the Skill if you retain all notices.
 
-This license covers the proprietary portions of the official code2ae-http CLI
-and arbifx-render renderer, including their embedded resources, in each bin/
-platform directory. "Software" below refers only to those portions. The
-respective copyright holders grant the following rights and retain all
-others. The Software is free of charge and closed source.
+CLI、渲染器及 ArbiFX 插件免费闭源，允许个人和商业使用。
+保留全部声明后，可将未修改的 CLI 和渲染器随原版或修改版 Skill 免费分发。
 
-The open Skill files identified in LICENSE remain under Apache-2.0. You may
-modify them and use them with the unmodified Software. Third-party components
-remain under their own licenses, which take precedence for those components.
-See THIRD_PARTY_NOTICES.md.
-
-2. Use and creative work
-
-You may install, copy and run the unmodified Software worldwide, free of
-charge, for personal or commercial work. You may use and adapt the included
-authoring templates to create effects. You may sell your creative work and
-charge for creative services. You retain any rights you have in your inputs
-and outputs. This license grants no rights to separately provided services.
-
-3. Redistribution
-
-You may redistribute complete, unmodified copies of the official Software
-free of charge, including with an original or modified Code2AE Skill. Include
-the required platform files, this license, all copyright and attribution
-notices, and the applicable third-party licenses and notices. Preserve the
-notices in the Software. The Apache-2.0 files may also be distributed without
-the Software under their own license.
-
-4. Limits
-
-Without prior written permission from the applicable rights holder, you may
-not modify or sublicense the Software, distribute modified builds, sell or
-rent the Software, or charge for access to it, including as part of a paid
-bundle. No source code license is granted for the Software. These limits do
-not restrict rights under third-party licenses or rights that cannot be
-excluded by applicable law.
-
-5. ArbiFX plug-in
-
-The ArbiFX After Effects plug-in and Start host are separate, free-to-use,
-closed-source products. They are downloaded separately and governed by the
-license accompanying their release. The ArbiFX license and Chinese version
-are reproduced for reference in references/licenses/ArbiFX.txt and
-references/licenses/ArbiFX.zh-CN.txt. This file does not relicense them.
-
-6. Warranty
-
-To the extent permitted by law, the Software is provided "as is", without
-warranties of any kind, express or implied, including merchantability,
-fitness for a particular purpose and non-infringement. To the extent
-permitted by law, the rights holders are not liable for damages arising
-from use of the Software. Mandatory legal protections remain unaffected.
-
-
-Code2AE 闭源免费软件许可证
-版本 1.0
-
-1. 适用范围
-
-本许可证适用于 bin/ 各平台目录中官方发布的 code2ae-http 命令行工具和
-arbifx-render 渲染器的专有部分，包括其中的专有内置资源。下文的“软件”
-仅指这些部分。各著作权人授予以下权利并保留其他权利。软件免费使用，
-源代码不公开。
-
-LICENSE 指明的开源 Skill 文件仍适用 Apache-2.0。您可以修改这些文件，
-并与未修改的软件配合使用。第三方组件适用各自的许可证，相应组件的许可
-条款优先。详情见 THIRD_PARTY_NOTICES.md。
-
-2. 使用与创作
-
-您可以在全球范围内免费安装、复制和运行未修改的软件，用于个人或商业
-活动。您可以使用和改编内置创作模板来制作效果，可以销售创作成果，也可以
-为客户提供收费的创作服务。您保留对输入内容和输出成果依法享有的权利。
-本许可证不授予对另行提供的服务的使用权。
-
-3. 再分发
-
-您可以免费再分发完整、未经修改的官方软件副本，包括将其随原版或修改后的
-Code2AE Skill 一同免费分发。请一并提供所需的平台文件、本许可证、所有
-版权和署名声明，以及适用的第三方许可证和声明，并保留软件中的各项声明。
-您也可以按 Apache-2.0 单独分发开源文件，无需捆绑本软件。
-
-4. 限制
-
-未经相应权利人事先书面许可，您不得修改或再许可本软件、分发修改版、出售
-或出租本软件，或就访问本软件收取费用，包括将其捆绑在收费产品中。本许可
-证不授予对本软件源代码的许可。这些限制不影响第三方许可证授予的权利，
-也不影响适用法律规定不得排除的权利。
-
-5. ArbiFX 插件
-
-ArbiFX After Effects 插件和 Start 宿主是独立的免费闭源产品，需另行下载，
-适用各自发行版随附的许可证。references/licenses/ArbiFX.txt 和
-references/licenses/ArbiFX.zh-CN.txt 收录了 ArbiFX 许可证的中英文版本，
-供查阅。本文件不变更插件和宿主的授权。
-
-6. 免责声明
-
-在法律允许的范围内，软件按现状提供，不提供任何明示或默示的保证，包括
-适销性、特定用途适用性和不侵权保证。在法律允许的范围内，权利人不承担
-因使用软件而产生的损害赔偿责任。法律规定的强制性保护不受影响。
+Third-party licenses / 第三方许可 — references/THIRD-PARTY.txt
